@@ -1,7 +1,7 @@
 Pull requests are the preferred way to contribute to UI for UWP. Any time you can send us a pull request with the changes that you want, we will have an easier time seeing what you are trying to do. But a pull request itself is not usually sufficient. Each pull request should bring some context and purpose with it, and it should be done against specific branch.
 
 ### Before You Start
-At the time you submit a Pull Request, it will be checked if you’ve signed the [Telerik UI for UWP Contribution License Agreement](https://docs.google.com/forms/d/e/1FAIpQLSfQAzVxnnfwRQmtJCVmB41_ig1gYow--Gr8qLvaDxJRNHPtUQ/viewform) to confirm you've read and acknowledged the legal aspects of your contributions. If you haven’t, you’ll be prompted to do so. The UI for UWP team cannot accept pull requests from users who have not signed the CLA first.
+At the time you submit a Pull Request, it will be checked if you’ve signed the [Telerik UI for UWP Contribution License Agreement](https://docs.google.com/forms/d/e/1FAIpQLScXkQkYKKZZKXV9aTkhvCT3Q1cACosyhKUILPdOl7Ly9PIL_g/viewform) to confirm you've read and acknowledged the legal aspects of your contributions. If you haven’t, you’ll be prompted to do so. The UI for UWP team cannot accept pull requests from users who have not signed the CLA first.
 
 This project has adopted the code of conduct defined by the Contributor Covenant to clarify expected behavior in our community. For more information see the [.NET Foundation Code of Conduct](https://dotnetfoundation.org/code-of-conduct).
 
