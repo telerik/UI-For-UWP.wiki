@@ -37,6 +37,6 @@ The issue or pull request marked with that label indicates the time that is need
 * status: wontfix - the issue won't be fixed. An additional information should be provided why the issue won't be resolved. Issues marked with that label are closed.
 
 ### Other
-* CLA: NO - the user that has created a pull request connected with a specific issue hasn't signed the [Contributor License Agreement](https://docs.google.com/forms/d/e/1FAIpQLSfQAzVxnnfwRQmtJCVmB41_ig1gYow--Gr8qLvaDxJRNHPtUQ/viewform).
-* CLA: YES - the user that has created a pull request connected with a specific issue has signed the [Contributor License Agreement](https://docs.google.com/forms/d/e/1FAIpQLSfQAzVxnnfwRQmtJCVmB41_ig1gYow--Gr8qLvaDxJRNHPtUQ/viewform)
+* CLA: NO - the user that has created a pull request connected with a specific issue hasn't signed the [Contributor License Agreement](https://docs.google.com/forms/d/e/1FAIpQLScXkQkYKKZZKXV9aTkhvCT3Q1cACosyhKUILPdOl7Ly9PIL_g/viewform).
+* CLA: YES - the user that has created a pull request connected with a specific issue has signed the [Contributor License Agreement](https://docs.google.com/forms/d/e/1FAIpQLScXkQkYKKZZKXV9aTkhvCT3Q1cACosyhKUILPdOl7Ly9PIL_g/viewform)
 * need more info - additional information is needed in order to be able to reproduce the issue.
